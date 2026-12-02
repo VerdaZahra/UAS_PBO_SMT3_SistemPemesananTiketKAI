@@ -1,7 +1,7 @@
-package com.kai.interfaces; // Menandakan lokasi package/folder interfaces
+package com.kai.interfaces;
 
-// Interface untuk template sistem login dan registrasi
 public interface Login {
-    void signUp(); // Method tanpa isi untuk proses daftar akun
-    boolean signIn(String username, String password); // Method tanpa isi untuk mengecek login
+    void signUp();
+    boolean signIn(String username, String password);
+    void signOut();
 }

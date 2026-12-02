@@ -1,9 +1,8 @@
-package com.kai.interfaces; // Menandakan lokasi package/folder interfaces
+package com.kai.interfaces;
 
-// Interface untuk template cetak dokumen
 public interface Cetak {
-    String PERUSAHAAN = "PT Kereta Api Indonesia (Persero)"; // Teks konstanta nama perusahaan
+    String PERUSAHAAN = "PT Kereta Api Indonesia (Persero)";
 
-    void cetakTiket(); // Method tanpa isi untuk mencetak tiket
-    void cetakStruk(); // Method tanpa isi untuk mencetak struk
+    void cetakTiket();
+    void cetakStruk();
 }
